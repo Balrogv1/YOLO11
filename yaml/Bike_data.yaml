@@ -1,0 +1,1 @@
+train: E:/ROSc1/AIC/DATA/Bike/VOCdevkit/train/images  # train images (relative to 'path') 128 imagesval: E:/ROSc1/AIC/DATA/Bike/VOCdevkit/val/images      # val images (relative to 'path') 128 images#test: E:/ROSc1/yolo11-ros/VOCdevkit1/car/test/imagesnc: 2# Classesnames: ["down", "up"]
