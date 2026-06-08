@@ -7,7 +7,7 @@ import os
 model_weights_path = 'runs/detect/glasses1/weights/best.pt'
 # model_weights_path = 'runs/detect/train14/weights/best.pt'
 # 要预测的图片路径
-image_path = 'data/glasses/1.jpg'
+image_path = 'data/glasses/2.jpg'
 
 # 确保输出目录存在
 output_dir = 'runs/detect/predict_custom_model'
@@ -24,13 +24,14 @@ try:
     # 2. 对图片进行预测
     results = model.predict(
         source=image_path,
-        conf=0.5,
+        conf=0.8,
         iou=0.2,
         save=True,
         show=True,
         project='runs/detect',
         name='predict_custom_model',
-        exist_ok=True
+        exist_ok=True,
+        device = 0,
     )
 
     print("\n预测完成！")
